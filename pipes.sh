@@ -2,6 +2,11 @@
 # pipes.sh: Animated pipes terminal screensaver.
 # https://github.com/pipeseroni/pipes.sh
 #
+# Modified by: JAMES STITT
+# Date: December 2, 2026
+# IUP Unix Mission Assignment
+#
+#
 # Copyright (c) 2015-2018 Pipeseroni/pipes.sh contributors
 # Copyright (c) 2013-2015 Yu-Jie Lin
 # Copyright (c) 2010 Matthew Simpson
